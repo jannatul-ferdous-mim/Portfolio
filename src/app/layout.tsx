@@ -3,6 +3,7 @@ import { Bricolage_Grotesque, Inter_Tight, JetBrains_Mono } from "next/font/goog
 
 import { Footer } from "@/components/layout/Footer";
 import { Nav } from "@/components/layout/Nav";
+import { SignalRail } from "@/components/layout/SignalRail";
 import { profile } from "@/data/profile";
 import "./globals.css";
 
@@ -47,6 +48,7 @@ export default function RootLayout({
         </a>
 
         <span id="top" />
+        <SignalRail />
         <Nav />
         <main id="main">{children}</main>
         <Footer />
